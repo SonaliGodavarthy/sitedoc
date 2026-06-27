@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "SiteDoc",
+    "slug": "construction-site-photos",
+    "scheme": "sitedoc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0F1E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SiteDoc needs camera access to capture site photos.",
+        "NSMicrophoneUsageDescription": "SiteDoc needs microphone access to record voice notes.",
+        "NSPhotoLibraryUsageDescription": "SiteDoc needs photo library access to select site photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0F1E"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SiteDoc needs camera access to capture site photos.",
+          "microphonePermission": "SiteDoc needs microphone access to record voice notes."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "SiteDoc needs microphone access to record voice notes."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "SiteDoc needs photo library access.",
+          "savePhotosPermission": "SiteDoc needs permission to save photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
